@@ -1,0 +1,5 @@
+mcp
+pydantic>=2.0
+ffmpeg-python
+edge-tts 
+pyttsx3

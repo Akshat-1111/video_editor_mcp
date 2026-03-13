@@ -1,0 +1,821 @@
+2026-03-12 15:14:30 [INFO] ============================================================
+2026-03-12 15:14:30 [INFO] Video Editor MCP Server starting up
+2026-03-12 15:14:30 [INFO] Log file: D:\MCP\video_editor_mcp\logs\video_editor.log
+2026-03-12 15:14:30 [DEBUG] Initializing server 'video_editor_mcp'
+2026-03-12 15:14:30 [DEBUG] Registering handler for ListToolsRequest
+2026-03-12 15:14:30 [DEBUG] Registering handler for CallToolRequest
+2026-03-12 15:14:30 [DEBUG] Registering handler for ListResourcesRequest
+2026-03-12 15:14:30 [DEBUG] Registering handler for ReadResourceRequest
+2026-03-12 15:14:30 [DEBUG] Registering handler for PromptListRequest
+2026-03-12 15:14:30 [DEBUG] Registering handler for GetPromptRequest
+2026-03-12 15:14:30 [DEBUG] Registering handler for ListResourceTemplatesRequest
+2026-03-12 15:14:30 [INFO] FastMCP server initialized
+2026-03-12 15:14:30 [DEBUG] Using proactor: IocpProactor
+2026-03-12 15:14:56 [INFO] ============================================================
+2026-03-12 15:14:56 [INFO] Video Editor MCP Server starting up
+2026-03-12 15:14:56 [INFO] Log file: D:\MCP\video_editor_mcp\logs\video_editor.log
+2026-03-12 15:14:56 [DEBUG] Initializing server 'video_editor_mcp'
+2026-03-12 15:14:56 [DEBUG] Registering handler for ListToolsRequest
+2026-03-12 15:14:56 [DEBUG] Registering handler for CallToolRequest
+2026-03-12 15:14:56 [DEBUG] Registering handler for ListResourcesRequest
+2026-03-12 15:14:56 [DEBUG] Registering handler for ReadResourceRequest
+2026-03-12 15:14:56 [DEBUG] Registering handler for PromptListRequest
+2026-03-12 15:14:56 [DEBUG] Registering handler for GetPromptRequest
+2026-03-12 15:14:56 [DEBUG] Registering handler for ListResourceTemplatesRequest
+2026-03-12 15:14:56 [INFO] FastMCP server initialized
+2026-03-12 15:14:56 [DEBUG] Using proactor: IocpProactor
+2026-03-12 15:14:56 [DEBUG] Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-03-12 15:14:56 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020D4204C050>
+2026-03-12 15:14:56 [INFO] Processing request of type ListToolsRequest
+2026-03-12 15:14:56 [DEBUG] Dispatching request of type ListToolsRequest
+2026-03-12 15:14:56 [DEBUG] Response sent
+2026-03-12 15:14:56 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020D4204C2D0>
+2026-03-12 15:14:56 [INFO] Processing request of type ListPromptsRequest
+2026-03-12 15:14:56 [DEBUG] Dispatching request of type ListPromptsRequest
+2026-03-12 15:14:56 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020D420109D0>
+2026-03-12 15:14:56 [INFO] Processing request of type ListResourcesRequest
+2026-03-12 15:14:56 [DEBUG] Dispatching request of type ListResourcesRequest
+2026-03-12 15:14:56 [DEBUG] Listing resources
+2026-03-12 15:14:56 [DEBUG] Response sent
+2026-03-12 15:14:56 [DEBUG] Response sent
+2026-03-12 15:17:44 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020D41ED3A80>
+2026-03-12 15:17:44 [INFO] Processing request of type CallToolRequest
+2026-03-12 15:17:44 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-12 15:17:44 [INFO] ==================================================
+2026-03-12 15:17:44 [INFO] video_merge_clips START
+2026-03-12 15:17:44 [INFO]   clips      : 2
+2026-03-12 15:17:44 [INFO]   transition : circlecrop
+2026-03-12 15:17:44 [INFO]   td         : 1.0s
+2026-03-12 15:17:44 [INFO]   output     : D:\testmcp\Testmerge.mp4
+2026-03-12 15:17:44 [DEBUG] Validating file: D:\testmcp\neon_heart.mp4
+2026-03-12 15:17:44 [DEBUG] File valid: D:\testmcp\neon_heart.mp4 (11.0 MB)
+2026-03-12 15:17:44 [DEBUG] Validating file: D:\testmcp\videoplayback2.mp4
+2026-03-12 15:17:44 [DEBUG] File valid: D:\testmcp\videoplayback2.mp4 (3.0 MB)
+2026-03-12 15:17:44 [INFO] All 2 clips validated
+2026-03-12 15:17:44 [INFO] Normalizing clip 1/2: neon_heart.mp4
+2026-03-12 15:17:44 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\neon_heart.mp4 -vf fps=30,setpts=PTS-STARTPTS -af aresample=44100,asetpts=PTS-STARTPTS -c:v libx264 -preset ultrafast -crf 26 -c:a aac -ar 44100 -ac 2 -video_track_timescale 15360 -threads 4 C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpn6_6geez\norm_0.mp4
+
+2026-03-12 15:21:44 [DEBUG] FFmpeg succeeded
+2026-03-12 15:21:44 [INFO] Normalizing clip 2/2: videoplayback2.mp4
+2026-03-12 15:21:44 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\videoplayback2.mp4 -vf fps=30,setpts=PTS-STARTPTS -af aresample=44100,asetpts=PTS-STARTPTS -c:v libx264 -preset ultrafast -crf 26 -c:a aac -ar 44100 -ac 2 -video_track_timescale 15360 -threads 4 C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpn6_6geez\norm_1.mp4
+2026-03-12 15:21:50 [DEBUG] FFmpeg succeeded
+2026-03-12 15:21:52 [DEBUG] Duration of norm_0.mp4: 180.09s
+2026-03-12 15:21:52 [DEBUG] Duration of norm_1.mp4: 90.00s
+2026-03-12 15:21:52 [INFO] Normalized durations: [180.09, 90.0]
+2026-03-12 15:21:52 [INFO] xfade filtergraph: [0:v][1:v]xfade=transition=circlecrop:duration=1.0:offset=179.087007[vout];[0:a][1:a]acrossfade=d=1.0[aout]
+2026-03-12 15:21:52 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpn6_6geez\norm_0.mp4 -i C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpn6_6geez\norm_1.mp4 -filter_complex [0:v][1:v]xfade=transition=circlecrop:duration=1.0:offset=179.087007[vout];[0:a][1:a]acrossfade=d=1.0[aout] -map [vout] -map [aout] -c:v libx264 -preset ultrafast -crf 23 -threads 4 -c:a aac -ar 44100 D:\testmcp\Testmerge.mp4
+2026-03-12 15:22:19 [DEBUG] FFmpeg succeeded
+2026-03-12 15:22:19 [DEBUG] Duration of Testmerge.mp4: 269.10s
+2026-03-12 15:22:19 [INFO] video_merge_clips COMPLETE
+2026-03-12 15:22:19 [INFO]   output   : D:\testmcp\Testmerge.mp4 (44.59 MB, 269.10s)
+2026-03-12 15:22:19 [INFO] ==================================================
+2026-03-12 15:22:19 [INFO] Tool SUCCESS: Merged 2 clips with 'circlecrop' transition -> Testmerge.mp4
+2026-03-12 15:22:19 [DEBUG] Response sent
+2026-03-12 15:42:26 [INFO] ============================================================
+2026-03-12 15:42:26 [INFO] Video Editor MCP Server starting up
+2026-03-12 15:42:26 [INFO] Log file: D:\MCP\video_editor_mcp\logs\video_editor.log
+2026-03-12 15:42:26 [DEBUG] Initializing server 'video_editor_mcp'
+2026-03-12 15:42:26 [DEBUG] Registering handler for ListToolsRequest
+2026-03-12 15:42:26 [DEBUG] Registering handler for CallToolRequest
+2026-03-12 15:42:26 [DEBUG] Registering handler for ListResourcesRequest
+2026-03-12 15:42:26 [DEBUG] Registering handler for ReadResourceRequest
+2026-03-12 15:42:26 [DEBUG] Registering handler for PromptListRequest
+2026-03-12 15:42:26 [DEBUG] Registering handler for GetPromptRequest
+2026-03-12 15:42:26 [DEBUG] Registering handler for ListResourceTemplatesRequest
+2026-03-12 15:42:26 [INFO] FastMCP server initialized
+2026-03-12 15:42:26 [DEBUG] Using proactor: IocpProactor
+2026-03-12 15:42:26 [DEBUG] Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-03-12 15:42:26 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x000002AF73520050>
+2026-03-12 15:42:26 [INFO] Processing request of type ListToolsRequest
+2026-03-12 15:42:26 [DEBUG] Dispatching request of type ListToolsRequest
+2026-03-12 15:42:26 [DEBUG] Response sent
+2026-03-12 15:42:26 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x000002AF73520190>
+2026-03-12 15:42:26 [INFO] Processing request of type ListPromptsRequest
+2026-03-12 15:42:26 [DEBUG] Dispatching request of type ListPromptsRequest
+2026-03-12 15:42:26 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x000002AF733A3E10>
+2026-03-12 15:42:26 [INFO] Processing request of type ListResourcesRequest
+2026-03-12 15:42:26 [DEBUG] Dispatching request of type ListResourcesRequest
+2026-03-12 15:42:26 [DEBUG] Listing resources
+2026-03-12 15:42:26 [DEBUG] Response sent
+2026-03-12 15:42:26 [DEBUG] Response sent
+2026-03-12 16:32:30 [INFO] ============================================================
+2026-03-12 16:32:30 [INFO] Video Editor MCP Server starting up
+2026-03-12 16:32:30 [INFO] Log file: D:\MCP\video_editor_mcp\logs\video_editor.log
+2026-03-12 16:32:30 [DEBUG] Initializing server 'video_editor_mcp'
+2026-03-12 16:32:30 [DEBUG] Registering handler for ListToolsRequest
+2026-03-12 16:32:30 [DEBUG] Registering handler for CallToolRequest
+2026-03-12 16:32:30 [DEBUG] Registering handler for ListResourcesRequest
+2026-03-12 16:32:30 [DEBUG] Registering handler for ReadResourceRequest
+2026-03-12 16:32:30 [DEBUG] Registering handler for PromptListRequest
+2026-03-12 16:32:30 [DEBUG] Registering handler for GetPromptRequest
+2026-03-12 16:32:30 [DEBUG] Registering handler for ListResourceTemplatesRequest
+2026-03-12 16:32:30 [INFO] FastMCP server initialized
+2026-03-12 16:32:30 [DEBUG] Using proactor: IocpProactor
+2026-03-12 16:32:54 [INFO] ============================================================
+2026-03-12 16:32:54 [INFO] Video Editor MCP Server starting up
+2026-03-12 16:32:54 [INFO] Log file: D:\MCP\video_editor_mcp\logs\video_editor.log
+2026-03-12 16:32:54 [DEBUG] Initializing server 'video_editor_mcp'
+2026-03-12 16:32:54 [DEBUG] Registering handler for ListToolsRequest
+2026-03-12 16:32:54 [DEBUG] Registering handler for CallToolRequest
+2026-03-12 16:32:54 [DEBUG] Registering handler for ListResourcesRequest
+2026-03-12 16:32:54 [DEBUG] Registering handler for ReadResourceRequest
+2026-03-12 16:32:54 [DEBUG] Registering handler for PromptListRequest
+2026-03-12 16:32:54 [DEBUG] Registering handler for GetPromptRequest
+2026-03-12 16:32:54 [DEBUG] Registering handler for ListResourceTemplatesRequest
+2026-03-12 16:32:54 [INFO] FastMCP server initialized
+2026-03-12 16:32:54 [DEBUG] Using proactor: IocpProactor
+2026-03-12 16:32:54 [DEBUG] Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-03-12 16:32:54 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000013A6639C050>
+2026-03-12 16:32:54 [INFO] Processing request of type ListToolsRequest
+2026-03-12 16:32:54 [DEBUG] Dispatching request of type ListToolsRequest
+2026-03-12 16:32:54 [DEBUG] Response sent
+2026-03-12 16:32:54 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000013A6639C190>
+2026-03-12 16:32:54 [INFO] Processing request of type ListPromptsRequest
+2026-03-12 16:32:54 [DEBUG] Dispatching request of type ListPromptsRequest
+2026-03-12 16:32:54 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000013A66212FD0>
+2026-03-12 16:32:54 [INFO] Processing request of type ListResourcesRequest
+2026-03-12 16:32:54 [DEBUG] Dispatching request of type ListResourcesRequest
+2026-03-12 16:32:54 [DEBUG] Listing resources
+2026-03-12 16:32:54 [DEBUG] Response sent
+2026-03-12 16:32:54 [DEBUG] Response sent
+2026-03-12 16:39:11 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000013A66350B00>
+2026-03-12 16:39:11 [INFO] Processing request of type CallToolRequest
+2026-03-12 16:39:11 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-12 16:39:11 [INFO] ==================================================
+2026-03-12 16:39:11 [INFO] video_add_smart_music START
+2026-03-12 16:39:11 [INFO]   video     : D:\testmcp\Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4
+2026-03-12 16:39:11 [INFO]   music     : D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3
+2026-03-12 16:39:11 [INFO]   output    : D:\Reel.mp4
+2026-03-12 16:39:11 [INFO]   strategy  : energetic
+2026-03-12 16:39:11 [INFO]   music_vol : 0.6
+2026-03-12 16:39:11 [INFO]   orig_vol  : 0.8
+2026-03-12 16:39:11 [INFO]   fade      : 2.0s
+2026-03-12 16:39:11 [DEBUG] Validating file: D:\testmcp\Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4
+2026-03-12 16:39:11 [DEBUG] File valid: D:\testmcp\Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4 (74.0 MB)
+2026-03-12 16:39:11 [DEBUG] Validating file: D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3
+2026-03-12 16:39:11 [DEBUG] File valid: D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3 (2.5 MB)
+2026-03-12 16:39:11 [INFO] Both files validated
+2026-03-12 16:39:14 [DEBUG] Duration of Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4: 222.60s
+2026-03-12 16:39:14 [DEBUG] Duration of Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3: 163.30s
+2026-03-12 16:39:14 [INFO] Video duration : 222.60s
+2026-03-12 16:39:14 [INFO] Music duration : 163.30s
+2026-03-12 16:39:14 [WARNING] Music (163.3s) is shorter than video (222.6s) — will use full song from best point
+2026-03-12 16:39:14 [INFO] Need 163.30s of music
+2026-03-12 16:39:14 [INFO] STEP 2: Music energy analysis
+2026-03-12 16:39:14 [INFO] Extracting PCM for energy analysis (mono 22050Hz)
+2026-03-12 16:39:14 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3 -ac 1 -ar 22050 -f s16le C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp2dddfwgp\analysis.pcm
+2026-03-12 16:43:11 [DEBUG] FFmpeg succeeded
+2026-03-12 16:43:11 [DEBUG] PCM file: 7201354 bytes
+2026-03-12 16:43:11 [INFO] PCM extracted: 3600677 samples at 22050Hz (163.3s)
+2026-03-12 16:43:11 [INFO] Computing RMS windows | window=163.3s hop=0.5s total=163.3s
+2026-03-12 16:43:12 [INFO] Computed 1 windows
+2026-03-12 16:43:12 [INFO] STEP 3: Scoring windows | strategy=energetic
+2026-03-12 16:43:12 [INFO] Scoring 1 windows | strategy=energetic
+2026-03-12 16:43:12 [INFO] Top 5 windows: [(1.0, 0.0)]
+2026-03-12 16:43:12 [WARNING] No scored window fits cleanly — using safe fallback start
+2026-03-12 16:43:12 [INFO] Fallback start: 0.00s
+2026-03-12 16:43:12 [INFO] Selected music segment: 0.00s -> 163.30s (score=1.000)
+2026-03-12 16:43:12 [INFO] STEP 4: Trimming and fading music segment
+2026-03-12 16:43:12 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -ss 0.0 -t 163.296 -i D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3 -af afade=t=in:st=0:d=2.0,afade=t=out:st=161.296:d=2.0 -c:a aac -ar 44100 -ac 2 -q:a 2 C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp2dddfwgp\trimmed_music.aac
+2026-03-12 16:43:23 [DEBUG] FFmpeg succeeded
+2026-03-12 16:43:23 [INFO] Music trimmed and faded: 5355.8 KB
+2026-03-12 16:43:23 [INFO] STEP 5: Mixing music into video
+2026-03-12 16:43:23 [INFO] amix filter: [0:a]volume=0.8[orig];[1:a]volume=0.6[music];[orig][music]amix=inputs=2:duration=first:dropout_transition=2[aout]
+2026-03-12 16:43:23 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4 -i C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp2dddfwgp\trimmed_music.aac -filter_complex [0:a]volume=0.8[orig];[1:a]volume=0.6[music];[orig][music]amix=inputs=2:duration=first:dropout_transition=2[aout] -map 0:v -map [aout] -c:v copy -c:a aac -ar 44100 -threads 4 D:\Reel.mp4
+2026-03-12 16:43:33 [DEBUG] FFmpeg succeeded
+2026-03-12 16:43:33 [DEBUG] Duration of Reel.mp4: 222.60s
+2026-03-12 16:43:33 [INFO] video_add_smart_music COMPLETE
+2026-03-12 16:43:33 [INFO]   output       : D:\Reel.mp4 (74.16 MB, 222.60s)
+2026-03-12 16:43:33 [INFO]   music used   : 0.00s -> 163.30s of Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3
+2026-03-12 16:43:33 [INFO]   strategy     : energetic | score=1.000
+2026-03-12 16:43:33 [INFO] ==================================================
+2026-03-12 16:43:33 [INFO] Tool SUCCESS: Added best 'energetic' segment of 'Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3' (0.0s-163.3s) to video
+2026-03-12 16:43:33 [DEBUG] Response sent
+2026-03-12 16:49:31 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000013A6628E8D0>
+2026-03-12 16:49:31 [INFO] Processing request of type CallToolRequest
+2026-03-12 16:49:31 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-12 16:49:31 [INFO] ▶ video_trim_clip | video=D:\testmcp\Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4 | start=2:00 | end=3:00
+2026-03-12 16:49:31 [DEBUG] Validating file: D:\testmcp\Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4
+2026-03-12 16:49:31 [DEBUG] File valid: D:\testmcp\Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4 (74.0 MB)
+2026-03-12 16:49:31 [DEBUG] Duration of Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4: 222.60s
+2026-03-12 16:49:31 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4 -ss 2:00 -to 3:00 -c copy -avoid_negative_ts make_zero D:\testmcp\trimmed_segment.mp4
+2026-03-12 16:53:31 [DEBUG] FFmpeg succeeded
+2026-03-12 16:53:31 [DEBUG] Duration of trimmed_segment.mp4: 60.01s
+2026-03-12 16:53:31 [INFO] ✅ Trimmed → D:\testmcp\trimmed_segment.mp4 (60.01s)
+2026-03-12 16:53:31 [INFO] Tool SUCCESS: ✅ Trimmed 'Powerhouse from Coolie - God of war Kratos version - Gameophobia (720p, h264).mp4' → 60.0s clip
+2026-03-12 16:53:31 [DEBUG] Response sent
+2026-03-12 17:02:22 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000013A6630EBE0>
+2026-03-12 17:02:22 [INFO] Processing request of type CallToolRequest
+2026-03-12 17:02:22 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-12 17:02:22 [INFO] ==================================================
+2026-03-12 17:02:22 [INFO] video_add_smart_music START
+2026-03-12 17:02:22 [INFO]   video     : D:\testmcp\trimmed_segment.mp4
+2026-03-12 17:02:22 [INFO]   music     : D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3
+2026-03-12 17:02:22 [INFO]   output    : D:\Reel.mp4
+2026-03-12 17:02:22 [INFO]   strategy  : energetic
+2026-03-12 17:02:22 [INFO]   music_vol : 1.0
+2026-03-12 17:02:22 [INFO]   orig_vol  : 0.0
+2026-03-12 17:02:22 [INFO]   fade      : 2.0s
+2026-03-12 17:02:22 [DEBUG] Validating file: D:\testmcp\trimmed_segment.mp4
+2026-03-12 17:02:22 [DEBUG] File valid: D:\testmcp\trimmed_segment.mp4 (21.7 MB)
+2026-03-12 17:02:22 [DEBUG] Validating file: D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3
+2026-03-12 17:02:22 [DEBUG] File valid: D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3 (2.5 MB)
+2026-03-12 17:02:22 [INFO] Both files validated
+2026-03-12 17:02:22 [DEBUG] Duration of trimmed_segment.mp4: 60.01s
+2026-03-12 17:02:22 [DEBUG] Duration of Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3: 163.30s
+2026-03-12 17:02:22 [INFO] Video duration : 60.01s
+2026-03-12 17:02:22 [INFO] Music duration : 163.30s
+2026-03-12 17:02:22 [INFO] Need 60.01s of music
+2026-03-12 17:02:22 [INFO] STEP 2: Music energy analysis
+2026-03-12 17:02:22 [INFO] Extracting PCM for energy analysis (mono 22050Hz)
+2026-03-12 17:02:22 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3 -ac 1 -ar 22050 -f s16le C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp1xrl0_mg\analysis.pcm
+2026-03-12 17:06:22 [DEBUG] FFmpeg succeeded
+2026-03-12 17:06:22 [DEBUG] PCM file: 7201354 bytes
+2026-03-12 17:06:22 [INFO] PCM extracted: 3600677 samples at 22050Hz (163.3s)
+2026-03-12 17:06:22 [INFO] Computing RMS windows | window=60.0s hop=0.5s total=163.3s
+2026-03-12 17:06:58 [INFO] Computed 207 windows
+2026-03-12 17:06:58 [INFO] STEP 3: Scoring windows | strategy=energetic
+2026-03-12 17:06:58 [INFO] Scoring 207 windows | strategy=energetic
+2026-03-12 17:06:58 [INFO] Top 5 windows: [(1.0, 100.0), (1.0, 99.5), (0.998, 100.5), (0.996, 99.0), (0.995, 101.0)]
+2026-03-12 17:06:58 [INFO] Best window: start=100.00s score=1.000 (fits 60.0s before end)
+2026-03-12 17:06:58 [INFO] Selected music segment: 100.00s -> 160.01s (score=1.000)
+2026-03-12 17:06:58 [INFO] STEP 4: Trimming and fading music segment
+2026-03-12 17:06:58 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -ss 100.0 -t 60.01175 -i D:\testmcp\Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3 -af afade=t=in:st=0:d=2.0,afade=t=out:st=58.012:d=2.0 -c:a aac -ar 44100 -ac 2 -q:a 2 C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp1xrl0_mg\trimmed_music.aac
+2026-03-12 17:07:00 [DEBUG] FFmpeg succeeded
+2026-03-12 17:07:00 [INFO] Music trimmed and faded: 1998.2 KB
+2026-03-12 17:07:00 [INFO] STEP 5: Mixing music into video
+2026-03-12 17:07:00 [INFO] amix filter: [0:a]volume=0.0[orig];[1:a]volume=1.0[music];[orig][music]amix=inputs=2:duration=first:dropout_transition=2[aout]
+2026-03-12 17:07:00 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\trimmed_segment.mp4 -i C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp1xrl0_mg\trimmed_music.aac -filter_complex [0:a]volume=0.0[orig];[1:a]volume=1.0[music];[orig][music]amix=inputs=2:duration=first:dropout_transition=2[aout] -map 0:v -map [aout] -c:v copy -c:a aac -ar 44100 -threads 4 D:\Reel.mp4
+2026-03-12 17:07:02 [DEBUG] FFmpeg succeeded
+2026-03-12 17:07:03 [DEBUG] Duration of Reel.mp4: 60.01s
+2026-03-12 17:07:03 [INFO] video_add_smart_music COMPLETE
+2026-03-12 17:07:03 [INFO]   output       : D:\Reel.mp4 (21.68 MB, 60.01s)
+2026-03-12 17:07:03 [INFO]   music used   : 100.00s -> 160.01s of Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3
+2026-03-12 17:07:03 [INFO]   strategy     : energetic | score=1.000
+2026-03-12 17:07:03 [INFO] ==================================================
+2026-03-12 17:07:03 [INFO] Tool SUCCESS: Added best 'energetic' segment of 'Dhurandhar The Revenge - AARI AARI  Ranveer Singh  Shashwat Sachdev, Bombay Rockers  Aditya Dhar - T-Series.mp3' (100.0s-160.0s) to video
+2026-03-12 17:07:03 [DEBUG] Response sent
+-------------------------
+2026-03-13 13:09:34 [INFO] ============================================================
+2026-03-13 13:09:34 [INFO] Video Editor MCP Server starting up
+2026-03-13 13:09:34 [INFO] Log file: D:\MCP\video_editor_mcp\logs\video_editor.log
+2026-03-13 13:09:34 [DEBUG] Initializing server 'video_editor_mcp'
+2026-03-13 13:09:34 [DEBUG] Registering handler for ListToolsRequest
+2026-03-13 13:09:34 [DEBUG] Registering handler for CallToolRequest
+2026-03-13 13:09:34 [DEBUG] Registering handler for ListResourcesRequest
+2026-03-13 13:09:34 [DEBUG] Registering handler for ReadResourceRequest
+2026-03-13 13:09:34 [DEBUG] Registering handler for PromptListRequest
+2026-03-13 13:09:34 [DEBUG] Registering handler for GetPromptRequest
+2026-03-13 13:09:34 [DEBUG] Registering handler for ListResourceTemplatesRequest
+2026-03-13 13:09:34 [INFO] FastMCP server initialized
+2026-03-13 13:09:34 [DEBUG] Using proactor: IocpProactor
+2026-03-13 13:10:25 [INFO] ============================================================
+2026-03-13 13:10:25 [INFO] Video Editor MCP Server starting up
+2026-03-13 13:10:25 [INFO] Log file: D:\MCP\video_editor_mcp\logs\video_editor.log
+2026-03-13 13:10:25 [DEBUG] Initializing server 'video_editor_mcp'
+2026-03-13 13:10:25 [DEBUG] Registering handler for ListToolsRequest
+2026-03-13 13:10:25 [DEBUG] Registering handler for CallToolRequest
+2026-03-13 13:10:25 [DEBUG] Registering handler for ListResourcesRequest
+2026-03-13 13:10:25 [DEBUG] Registering handler for ReadResourceRequest
+2026-03-13 13:10:25 [DEBUG] Registering handler for PromptListRequest
+2026-03-13 13:10:25 [DEBUG] Registering handler for GetPromptRequest
+2026-03-13 13:10:25 [DEBUG] Registering handler for ListResourceTemplatesRequest
+2026-03-13 13:10:25 [INFO] FastMCP server initialized
+2026-03-13 13:10:26 [DEBUG] Using proactor: IocpProactor
+2026-03-13 13:10:26 [DEBUG] Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-03-13 13:10:26 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C7548190>
+2026-03-13 13:10:26 [INFO] Processing request of type ListToolsRequest
+2026-03-13 13:10:26 [DEBUG] Dispatching request of type ListToolsRequest
+2026-03-13 13:10:26 [DEBUG] Response sent
+2026-03-13 13:10:26 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C75482D0>
+2026-03-13 13:10:26 [INFO] Processing request of type ListPromptsRequest
+2026-03-13 13:10:26 [DEBUG] Dispatching request of type ListPromptsRequest
+2026-03-13 13:10:26 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C738B490>
+2026-03-13 13:10:26 [INFO] Processing request of type ListResourcesRequest
+2026-03-13 13:10:26 [DEBUG] Dispatching request of type ListResourcesRequest
+2026-03-13 13:10:26 [DEBUG] Listing resources
+2026-03-13 13:10:26 [DEBUG] Response sent
+2026-03-13 13:10:26 [DEBUG] Response sent
+2026-03-13 13:15:12 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C74E42B0>
+2026-03-13 13:15:12 [INFO] Processing request of type CallToolRequest
+2026-03-13 13:15:12 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 13:15:12 [INFO] ==================================================
+2026-03-13 13:15:12 [INFO] video_add_smart_music START
+2026-03-13 13:15:12 [INFO]   video     : D:\testmcp\13_2_26.mp4
+2026-03-13 13:15:12 [INFO]   music     : D:\testmcp\Foreign Visitors Arrive - Patrick Doyle.mp3
+2026-03-13 13:15:12 [INFO]   output    : D:\Reel.mp4
+2026-03-13 13:15:12 [INFO]   strategy  : auto
+2026-03-13 13:15:12 [INFO]   music_vol : 1.0
+2026-03-13 13:15:12 [INFO]   orig_vol  : 0.0
+2026-03-13 13:15:12 [INFO]   fade      : 2.0s
+2026-03-13 13:15:12 [DEBUG] Validating file: D:\testmcp\13_2_26.mp4
+2026-03-13 13:15:12 [DEBUG] File valid: D:\testmcp\13_2_26.mp4 (84.6 MB)
+2026-03-13 13:15:12 [DEBUG] Validating file: D:\testmcp\Foreign Visitors Arrive - Patrick Doyle.mp3
+2026-03-13 13:15:12 [DEBUG] File valid: D:\testmcp\Foreign Visitors Arrive - Patrick Doyle.mp3 (3.4 MB)
+2026-03-13 13:15:12 [INFO] Both files validated
+2026-03-13 13:15:13 [DEBUG] Duration of 13_2_26.mp4: 157.03s
+2026-03-13 13:15:13 [DEBUG] Duration of Foreign Visitors Arrive - Patrick Doyle.mp3: 89.42s
+2026-03-13 13:15:13 [INFO] Video duration : 157.03s
+2026-03-13 13:15:13 [INFO] Music duration : 89.42s
+2026-03-13 13:15:13 [WARNING] Music (89.4s) is shorter than video (157.0s) — will use full song from best point
+2026-03-13 13:15:13 [INFO] Need 89.42s of music
+2026-03-13 13:15:13 [INFO] STEP 2: Music energy analysis
+2026-03-13 13:15:13 [INFO] Extracting PCM for energy analysis (mono 22050Hz)
+2026-03-13 13:15:13 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Foreign Visitors Arrive - Patrick Doyle.mp3 -ac 1 -ar 22050 -f s16le C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpa59o5iqy\analysis.pcm
+2026-03-13 13:19:12 [DEBUG] FFmpeg succeeded
+2026-03-13 13:19:12 [DEBUG] PCM file: 3943600 bytes
+2026-03-13 13:19:12 [INFO] PCM extracted: 1971800 samples at 22050Hz (89.4s)
+2026-03-13 13:19:12 [INFO] Computing RMS windows | window=89.4s hop=0.5s total=89.4s
+2026-03-13 13:19:12 [INFO] Computed 1 windows
+2026-03-13 13:19:12 [INFO] STEP 3: Scoring windows | strategy=auto
+2026-03-13 13:19:12 [INFO] Scoring 1 windows | strategy=auto
+2026-03-13 13:19:12 [INFO] Top 5 windows: [(1.0, 0.0)]
+2026-03-13 13:19:12 [WARNING] No scored window fits cleanly — using safe fallback start
+2026-03-13 13:19:12 [INFO] Fallback start: 0.00s
+2026-03-13 13:19:12 [INFO] Selected music segment: 0.00s -> 89.42s (score=1.000)
+2026-03-13 13:19:12 [INFO] STEP 4: Trimming and fading music segment
+2026-03-13 13:19:12 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -ss 0.0 -t 89.424 -i D:\testmcp\Foreign Visitors Arrive - Patrick Doyle.mp3 -af afade=t=in:st=0:d=2.0,afade=t=out:st=87.424:d=2.0 -c:a aac -ar 44100 -ac 2 -q:a 2 C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpa59o5iqy\trimmed_music.aac
+2026-03-13 13:19:18 [DEBUG] FFmpeg succeeded
+2026-03-13 13:19:18 [INFO] Music trimmed and faded: 3259.6 KB
+2026-03-13 13:19:18 [INFO] STEP 5: Mixing music into video
+2026-03-13 13:19:18 [INFO] amix filter: [0:a]volume=0.0[orig];[1:a]volume=1.0[music];[orig][music]amix=inputs=2:duration=first:dropout_transition=2[aout]
+2026-03-13 13:19:18 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\13_2_26.mp4 -i C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpa59o5iqy\trimmed_music.aac -filter_complex [0:a]volume=0.0[orig];[1:a]volume=1.0[music];[orig][music]amix=inputs=2:duration=first:dropout_transition=2[aout] -map 0:v -map [aout] -c:v copy -c:a aac -ar 44100 -threads 4 D:\Reel.mp4
+2026-03-13 13:19:22 [DEBUG] FFmpeg succeeded
+2026-03-13 13:19:22 [DEBUG] Duration of Reel.mp4: 157.03s
+2026-03-13 13:19:22 [INFO] video_add_smart_music COMPLETE
+2026-03-13 13:19:22 [INFO]   output       : D:\Reel.mp4 (82.47 MB, 157.03s)
+2026-03-13 13:19:22 [INFO]   music used   : 0.00s -> 89.42s of Foreign Visitors Arrive - Patrick Doyle.mp3
+2026-03-13 13:19:22 [INFO]   strategy     : auto | score=1.000
+2026-03-13 13:19:22 [INFO] ==================================================
+2026-03-13 13:19:22 [INFO] Tool SUCCESS: Added best 'auto' segment of 'Foreign Visitors Arrive - Patrick Doyle.mp3' (0.0s-89.4s) to video
+2026-03-13 13:19:22 [DEBUG] Response sent
+2026-03-13 13:39:52 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C7406690>
+2026-03-13 13:39:52 [INFO] Processing request of type CallToolRequest
+2026-03-13 13:39:52 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 13:39:52 [INFO] ==================================================
+2026-03-13 13:39:52 [INFO] video_add_smart_music START
+2026-03-13 13:39:52 [INFO]   video     : D:\testmcp\FORZA HORIZON 5.mp4
+2026-03-13 13:39:52 [INFO]   music     : D:\testmcp\Race.mp3
+2026-03-13 13:39:52 [INFO]   output    : D:\testmcp\Race_Forza.mp4
+2026-03-13 13:39:52 [INFO]   strategy  : auto
+2026-03-13 13:39:52 [INFO]   music_vol : 1.0
+2026-03-13 13:39:52 [INFO]   orig_vol  : 0.0
+2026-03-13 13:39:52 [INFO]   fade      : 2.0s
+2026-03-13 13:39:52 [DEBUG] Validating file: D:\testmcp\FORZA HORIZON 5.mp4
+2026-03-13 13:39:52 [DEBUG] File valid: D:\testmcp\FORZA HORIZON 5.mp4 (34.4 MB)
+2026-03-13 13:39:52 [DEBUG] Validating file: D:\testmcp\Race.mp3
+2026-03-13 13:39:52 [DEBUG] File valid: D:\testmcp\Race.mp3 (6.4 MB)
+2026-03-13 13:39:52 [INFO] Both files validated
+2026-03-13 13:39:52 [DEBUG] Duration of FORZA HORIZON 5.mp4: 80.94s
+2026-03-13 13:39:52 [DEBUG] Duration of Race.mp3: 167.66s
+2026-03-13 13:39:52 [INFO] Video duration : 80.94s
+2026-03-13 13:39:52 [INFO] Music duration : 167.66s
+2026-03-13 13:39:52 [INFO] Need 80.94s of music
+2026-03-13 13:39:52 [INFO] STEP 2: Music energy analysis
+2026-03-13 13:39:52 [INFO] Extracting PCM for energy analysis (mono 22050Hz)
+2026-03-13 13:39:52 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Race.mp3 -ac 1 -ar 22050 -f s16le C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpnr22lppf\analysis.pcm
+2026-03-13 13:43:52 [DEBUG] FFmpeg succeeded
+2026-03-13 13:43:52 [DEBUG] PCM file: 7393984 bytes
+2026-03-13 13:43:52 [INFO] PCM extracted: 3696992 samples at 22050Hz (167.7s)
+2026-03-13 13:43:52 [INFO] Computing RMS windows | window=80.9s hop=0.5s total=167.7s
+2026-03-13 13:44:40 [INFO] Computed 174 windows
+2026-03-13 13:44:40 [INFO] STEP 3: Scoring windows | strategy=auto
+2026-03-13 13:44:40 [INFO] Scoring 174 windows | strategy=auto
+2026-03-13 13:44:40 [INFO] Top 5 windows: [(1.0, 15.0), (1.0, 14.5), (1.0, 15.5), (0.998, 14.0), (0.996, 17.5)]
+2026-03-13 13:44:40 [INFO] Best window: start=15.00s score=1.000 (fits 80.9s before end)
+2026-03-13 13:44:40 [INFO] Selected music segment: 15.00s -> 95.94s (score=1.000)
+2026-03-13 13:44:40 [INFO] STEP 4: Trimming and fading music segment
+2026-03-13 13:44:40 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -ss 15.0 -t 80.938209 -i D:\testmcp\Race.mp3 -af afade=t=in:st=0:d=2.0,afade=t=out:st=78.938:d=2.0 -c:a aac -ar 44100 -ac 2 -q:a 2 C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpnr22lppf\trimmed_music.aac
+2026-03-13 13:44:43 [DEBUG] FFmpeg succeeded
+2026-03-13 13:44:43 [INFO] Music trimmed and faded: 3124.6 KB
+2026-03-13 13:44:43 [INFO] STEP 5: Mixing music into video
+2026-03-13 13:44:43 [INFO] amix filter: [0:a]volume=0.0[orig];[1:a]volume=1.0[music];[orig][music]amix=inputs=2:duration=first:dropout_transition=2[aout]
+2026-03-13 13:44:43 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\FORZA HORIZON 5.mp4 -i C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpnr22lppf\trimmed_music.aac -filter_complex [0:a]volume=0.0[orig];[1:a]volume=1.0[music];[orig][music]amix=inputs=2:duration=first:dropout_transition=2[aout] -map 0:v -map [aout] -c:v copy -c:a aac -ar 44100 -threads 4 D:\testmcp\Race_Forza.mp4
+2026-03-13 13:44:47 [DEBUG] FFmpeg succeeded
+2026-03-13 13:44:47 [DEBUG] Duration of Race_Forza.mp4: 80.94s
+2026-03-13 13:44:47 [INFO] video_add_smart_music COMPLETE
+2026-03-13 13:44:47 [INFO]   output       : D:\testmcp\Race_Forza.mp4 (34.46 MB, 80.94s)
+2026-03-13 13:44:47 [INFO]   music used   : 15.00s -> 95.94s of Race.mp3
+2026-03-13 13:44:47 [INFO]   strategy     : auto | score=1.000
+2026-03-13 13:44:47 [INFO] ==================================================
+2026-03-13 13:44:47 [INFO] Tool SUCCESS: Added best 'auto' segment of 'Race.mp3' (15.0s-95.9s) to video
+2026-03-13 13:44:47 [DEBUG] Response sent
+2026-03-13 14:22:19 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C74F47C0>
+2026-03-13 14:22:19 [INFO] Processing request of type CallToolRequest
+2026-03-13 14:22:19 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 14:22:19 [INFO] ==================================================
+2026-03-13 14:22:19 [INFO] video_color_grade START
+2026-03-13 14:22:19 [INFO]   video   : D:\testmcp\Race_Forza.mp4
+2026-03-13 14:22:19 [INFO]   output  : D:\testmcp\Race_Forza_Cinematic.mp4
+2026-03-13 14:22:19 [INFO]   preset  : cinematic
+2026-03-13 14:22:19 [DEBUG] Validating file: D:\testmcp\Race_Forza.mp4
+2026-03-13 14:22:19 [DEBUG] File valid: D:\testmcp\Race_Forza.mp4 (34.5 MB)
+2026-03-13 14:22:19 [DEBUG] eq filter: eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050
+2026-03-13 14:22:19 [INFO] Preset 'cinematic': Desaturated teal-orange look — film blockbuster style
+2026-03-13 14:22:19 [INFO] Video filter: eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92'
+2026-03-13 14:22:19 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Race_Forza.mp4 -vf eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92' -c:v libx264 -preset ultrafast -crf 23 -threads 4 -c:a copy D:\testmcp\Race_Forza_Cinematic.mp4
+2026-03-13 14:23:17 [DEBUG] FFmpeg succeeded
+2026-03-13 14:23:17 [DEBUG] Duration of Race_Forza_Cinematic.mp4: 80.94s
+2026-03-13 14:23:17 [INFO] video_color_grade COMPLETE
+2026-03-13 14:23:17 [INFO]   output : D:\testmcp\Race_Forza_Cinematic.mp4 (85.92 MB, 80.94s)
+2026-03-13 14:23:17 [INFO]   filter : eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92'
+2026-03-13 14:23:17 [INFO] ==================================================
+2026-03-13 14:23:17 [INFO] Tool SUCCESS: Color grade 'cinematic' applied to 'Race_Forza_Cinematic.mp4'
+2026-03-13 14:23:17 [DEBUG] Response sent
+2026-03-13 14:23:17 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C74F4F30>
+2026-03-13 14:23:17 [INFO] Processing request of type CallToolRequest
+2026-03-13 14:23:17 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 14:23:17 [INFO] ==================================================
+2026-03-13 14:23:17 [INFO] video_color_grade START
+2026-03-13 14:23:17 [INFO]   video   : D:\testmcp\Race_Forza.mp4
+2026-03-13 14:23:17 [INFO]   output  : D:\testmcp\Race_Forza_Cinematic.mp4
+2026-03-13 14:23:17 [INFO]   preset  : cinematic
+2026-03-13 14:23:17 [DEBUG] Validating file: D:\testmcp\Race_Forza.mp4
+2026-03-13 14:23:17 [DEBUG] File valid: D:\testmcp\Race_Forza.mp4 (34.5 MB)
+2026-03-13 14:23:17 [DEBUG] eq filter: eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050
+2026-03-13 14:23:17 [INFO] Preset 'cinematic': Desaturated teal-orange look — film blockbuster style
+2026-03-13 14:23:17 [INFO] Video filter: eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92'
+2026-03-13 14:23:17 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Race_Forza.mp4 -vf eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92' -c:v libx264 -preset ultrafast -crf 23 -threads 4 -c:a copy D:\testmcp\Race_Forza_Cinematic.mp4
+2026-03-13 14:26:19 [DEBUG] FFmpeg succeeded
+2026-03-13 14:26:19 [DEBUG] Duration of Race_Forza_Cinematic.mp4: 80.94s
+2026-03-13 14:26:19 [INFO] video_color_grade COMPLETE
+2026-03-13 14:26:19 [INFO]   output : D:\testmcp\Race_Forza_Cinematic.mp4 (85.92 MB, 80.94s)
+2026-03-13 14:26:19 [INFO]   filter : eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92'
+2026-03-13 14:26:19 [INFO] ==================================================
+2026-03-13 14:26:19 [INFO] Tool SUCCESS: Color grade 'cinematic' applied to 'Race_Forza_Cinematic.mp4'
+2026-03-13 14:26:19 [DEBUG] Response sent
+2026-03-13 14:34:58 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C74CA550>
+2026-03-13 14:34:58 [INFO] Processing request of type CallToolRequest
+2026-03-13 14:34:58 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 14:34:58 [INFO] ==================================================
+2026-03-13 14:34:58 [INFO] video_color_grade START
+2026-03-13 14:34:58 [INFO]   video   : D:\testmcp\Race_Forza.mp4
+2026-03-13 14:34:58 [INFO]   output  : D:\testmcp\Race_Forza_Graded.mp4
+2026-03-13 14:34:58 [INFO]   preset  : cinematic
+2026-03-13 14:34:58 [DEBUG] Validating file: D:\testmcp\Race_Forza.mp4
+2026-03-13 14:34:58 [DEBUG] File valid: D:\testmcp\Race_Forza.mp4 (34.5 MB)
+2026-03-13 14:34:58 [DEBUG] eq filter: eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050
+2026-03-13 14:34:58 [INFO] Preset 'cinematic': Desaturated teal-orange look — film blockbuster style
+2026-03-13 14:34:58 [INFO] Video filter: eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92'
+2026-03-13 14:34:58 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Race_Forza.mp4 -vf eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92' -c:v libx264 -preset ultrafast -crf 23 -threads 4 -c:a copy D:\testmcp\Race_Forza_Graded.mp4
+2026-03-13 14:38:58 [DEBUG] FFmpeg succeeded
+2026-03-13 14:38:58 [DEBUG] Duration of Race_Forza_Graded.mp4: 80.94s
+2026-03-13 14:38:58 [INFO] video_color_grade COMPLETE
+2026-03-13 14:38:58 [INFO]   output : D:\testmcp\Race_Forza_Graded.mp4 (85.92 MB, 80.94s)
+2026-03-13 14:38:58 [INFO]   filter : eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92'
+2026-03-13 14:38:58 [INFO] ==================================================
+2026-03-13 14:38:58 [INFO] Tool SUCCESS: Color grade 'cinematic' applied to 'Race_Forza_Graded.mp4'
+2026-03-13 14:38:58 [DEBUG] Response sent
+2026-03-13 14:39:07 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C74C8C50>
+2026-03-13 14:39:07 [INFO] Processing request of type CallToolRequest
+2026-03-13 14:39:07 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 14:39:07 [INFO] ==================================================
+2026-03-13 14:39:07 [INFO] video_color_grade START
+2026-03-13 14:39:07 [INFO]   video   : D:\testmcp\Race_Forza.mp4
+2026-03-13 14:39:07 [INFO]   output  : D:\testmcp\Race_Forza_Graded.mp4
+2026-03-13 14:39:07 [INFO]   preset  : cinematic
+2026-03-13 14:39:07 [DEBUG] Validating file: D:\testmcp\Race_Forza.mp4
+2026-03-13 14:39:07 [DEBUG] File valid: D:\testmcp\Race_Forza.mp4 (34.5 MB)
+2026-03-13 14:39:07 [DEBUG] eq filter: eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050
+2026-03-13 14:39:07 [INFO] Preset 'cinematic': Desaturated teal-orange look — film blockbuster style
+2026-03-13 14:39:07 [INFO] Video filter: eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92'
+2026-03-13 14:39:07 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Race_Forza.mp4 -vf eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92' -c:v libx264 -preset ultrafast -crf 23 -threads 4 -c:a copy D:\testmcp\Race_Forza_Graded.mp4
+2026-03-13 14:40:12 [DEBUG] FFmpeg succeeded
+2026-03-13 14:40:13 [DEBUG] Duration of Race_Forza_Graded.mp4: 80.94s
+2026-03-13 14:40:13 [INFO] video_color_grade COMPLETE
+2026-03-13 14:40:13 [INFO]   output : D:\testmcp\Race_Forza_Graded.mp4 (85.92 MB, 80.94s)
+2026-03-13 14:40:13 [INFO]   filter : eq=brightness=-0.030:contrast=1.150:saturation=0.750:gamma=1.050,curves=r='0/0 0.3/0.25 0.7/0.75 1/0.95':g='0/0 0.5/0.48 1/1':b='0/0.03 0.4/0.45 1/0.92'
+2026-03-13 14:40:13 [INFO] ==================================================
+2026-03-13 14:40:13 [INFO] Tool SUCCESS: Color grade 'cinematic' applied to 'Race_Forza_Graded.mp4'
+2026-03-13 14:40:13 [DEBUG] Response sent
+2026-03-13 14:40:13 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C73AB4D0>
+2026-03-13 14:40:13 [INFO] Processing request of type CallToolRequest
+2026-03-13 14:40:13 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 14:40:13 [INFO] ==================================================
+2026-03-13 14:40:13 [INFO] video_color_grade START
+2026-03-13 14:40:13 [INFO]   video   : D:\testmcp\Race_Forza.mp4
+2026-03-13 14:40:13 [INFO]   output  : D:\testmcp\Race_Forza_Cyberpunk.mp4
+2026-03-13 14:40:13 [INFO]   preset  : neon
+2026-03-13 14:40:13 [DEBUG] Validating file: D:\testmcp\Race_Forza.mp4
+2026-03-13 14:40:13 [DEBUG] File valid: D:\testmcp\Race_Forza.mp4 (34.5 MB)
+2026-03-13 14:40:13 [ERROR] Tool ERROR: Unknown preset 'neon'. Choose from: ['cinematic', 'warm', 'cool', 'vintage', 'vivid', 'matte', 'noir', 'custom']
+2026-03-13 14:40:13 [DEBUG] Response sent
+2026-03-13 14:40:18 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C7505130>
+2026-03-13 14:40:18 [INFO] Processing request of type CallToolRequest
+2026-03-13 14:40:18 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 14:40:18 [INFO] ==================================================
+2026-03-13 14:40:18 [INFO] video_color_grade START
+2026-03-13 14:40:18 [INFO]   video   : D:\testmcp\Race_Forza.mp4
+2026-03-13 14:40:18 [INFO]   output  : D:\testmcp\Race_Forza_Cyberpunk.mp4
+2026-03-13 14:40:18 [INFO]   preset  : custom
+2026-03-13 14:40:18 [DEBUG] Validating file: D:\testmcp\Race_Forza.mp4
+2026-03-13 14:40:18 [DEBUG] File valid: D:\testmcp\Race_Forza.mp4 (34.5 MB)
+2026-03-13 14:40:18 [INFO] Custom mode | brightness=-0.05 contrast=1.35 saturation=2.0 gamma=0.8
+2026-03-13 14:40:18 [DEBUG] eq filter: eq=brightness=-0.050:contrast=1.350:saturation=2.000:gamma=0.800
+2026-03-13 14:40:18 [INFO] Video filter: eq=brightness=-0.050:contrast=1.350:saturation=2.000:gamma=0.800
+2026-03-13 14:40:18 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Race_Forza.mp4 -vf eq=brightness=-0.050:contrast=1.350:saturation=2.000:gamma=0.800 -c:v libx264 -preset ultrafast -crf 23 -threads 4 -c:a copy D:\testmcp\Race_Forza_Cyberpunk.mp4
+2026-03-13 14:44:18 [DEBUG] FFmpeg succeeded
+2026-03-13 14:44:18 [DEBUG] Duration of Race_Forza_Cyberpunk.mp4: 80.94s
+2026-03-13 14:44:18 [INFO] video_color_grade COMPLETE
+2026-03-13 14:44:18 [INFO]   output : D:\testmcp\Race_Forza_Cyberpunk.mp4 (81.41 MB, 80.94s)
+2026-03-13 14:44:18 [INFO]   filter : eq=brightness=-0.050:contrast=1.350:saturation=2.000:gamma=0.800
+2026-03-13 14:44:18 [INFO] ==================================================
+2026-03-13 14:44:18 [INFO] Tool SUCCESS: Color grade 'custom' applied to 'Race_Forza_Cyberpunk.mp4'
+2026-03-13 14:44:18 [DEBUG] Response sent
+2026-03-13 14:47:57 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C7543A10>
+2026-03-13 14:47:57 [INFO] Processing request of type CallToolRequest
+2026-03-13 14:47:57 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 14:47:57 [INFO] ==================================================
+2026-03-13 14:47:57 [INFO] video_add_lower_third START
+2026-03-13 14:47:57 [INFO]   video     : D:\testmcp\Race_Forza.mp4
+2026-03-13 14:47:57 [INFO]   output    : D:\testmcp\Lower_third_test.mp4
+2026-03-13 14:47:57 [INFO]   name      : 'Dominic Toretto'
+2026-03-13 14:47:57 [INFO]   title     : 'Family'
+2026-03-13 14:47:57 [INFO]   start     : 2.0s  duration: 4.0s
+2026-03-13 14:47:57 [INFO]   animation : slidein  position: lower_left
+2026-03-13 14:47:57 [DEBUG] Validating file: D:\testmcp\Race_Forza.mp4
+2026-03-13 14:47:57 [DEBUG] File valid: D:\testmcp\Race_Forza.mp4 (34.5 MB)
+2026-03-13 14:47:57 [DEBUG] Duration of Race_Forza.mp4: 80.94s
+2026-03-13 14:47:57 [INFO] Lower third visible: 2.00s -> 6.00s
+2026-03-13 14:47:57 [INFO] Name filter built
+2026-03-13 14:47:57 [DEBUG]   drawtext=text='Dominic Toretto':fontsize=36:fontcolor=white:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.80:box=1:boxcolor=black@0.55:boxborderw=10:alpha='if(between(t,2.0,6.0),1,0)'
+2026-03-13 14:47:57 [INFO] Title filter built
+2026-03-13 14:47:57 [DEBUG]   drawtext=text='Family':fontsize=24:fontcolor=yellow:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(between(t,2.0,6.0),1,0)'
+2026-03-13 14:47:57 [INFO] Running FFmpeg
+2026-03-13 14:47:57 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Race_Forza.mp4 -vf drawtext=text='Dominic Toretto':fontsize=36:fontcolor=white:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.80:box=1:boxcolor=black@0.55:boxborderw=10:alpha='if(between(t,2.0,6.0),1,0)',drawtext=text='Family':fontsize=24:fontcolor=yellow:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(between(t,2.0,6.0),1,0)' -c:v libx264 -preset ultrafast -crf 23 -threads 4 -c:a copy D:\testmcp\Lower_third_test.mp4
+2026-03-13 14:47:57 [ERROR] FFmpeg FAILED (code 4294967274):
+t709, progressive), 1280x720 [SAR 1:1 DAR 16:9], 3433 kb/s, 60 fps, 60 tbr, 15360 tbn, start 0.016016 (default)
+    Metadata:
+      handler_name    : ISO Media file produced by Google Inc.
+      vendor_id       : [0][0][0][0]
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, stereo, fltp, 130 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+      vendor_id       : [0][0][0][0]
+[AVFilterGraph @ 00000238e71cad40] No option name near 'h*0.80:box=1:boxcolor=black@0.55:boxborderw=10:alpha=if(between(t,2.0,6.0),1,0)'
+[AVFilterGraph @ 00000238e71cad40] Error parsing a filter description around: ,drawtext=text='Family':fontsize=24:fontcolor=yellow:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(between(t,2.0,6.0),1,0)'
+[AVFilterGraph @ 00000238e71cad40] Error parsing filterchain 'drawtext=text='Dominic Toretto':fontsize=36:fontcolor=white:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.80:box=1:boxcolor=black@0.55:boxborderw=10:alpha='if(between(t,2.0,6.0),1,0)',drawtext=text='Family':fontsize=24:fontcolor=yellow:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(between(t,2.0,6.0),1,0)'' around: ,drawtext=text='Family':fontsize=24:fontcolor=yellow:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(between(t,2.0,6.0),1,0)'
+Error opening output file D:\testmcp\Lower_third_test.mp4.
+Error opening output files: Invalid argument
+
+2026-03-13 14:47:57 [ERROR] RuntimeError: FFmpeg error:
+=text='Dominic Toretto':fontsize=36:fontcolor=white:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.80:box=1:boxcolor=black@0.55:boxborderw=10:alpha='if(between(t,2.0,6.0),1,0)',drawtext=text='Family':fontsize=24:fontcolor=yellow:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(between(t,2.0,6.0),1,0)'' around: ,drawtext=text='Family':fontsize=24:fontcolor=yellow:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(between(t,2.0,6.0),1,0)'
+Error opening output file D:\testmcp\Lower_third_test.mp4.
+Error opening output files: Invalid argument
+
+2026-03-13 14:47:57 [ERROR] Tool ERROR: FFmpeg error:
+=text='Dominic Toretto':fontsize=36:fontcolor=white:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.80:box=1:boxcolor=black@0.55:boxborderw=10:alpha='if(between(t,2.0,6.0),1,0)',drawtext=text='Family':fontsize=24:fontcolor=yellow:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(between(t,2.0,6.0),1,0)'' around: ,drawtext=text='Family':fontsize=24:fontcolor=yellow:x=if(lt(t,2.0),-w,if(lt(t,2.400),(-w+((w*0.04)+w)*(t-2.000)/0.400),if(lt(t,5.600),w*0.04,if(lt(t,6.000),((w*0.04)*(1-(t-5.600)/0.400)-w*(t-5.600)/0.400),-w)))):y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(between(t,2.0,6.0),1,0)'
+Error opening output file D:\testmcp\Lower_third_test.mp4.
+Error opening output files: Invalid argument
+
+2026-03-13 14:47:57 [DEBUG] Response sent
+2026-03-13 14:48:02 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x00000184C7543310>
+2026-03-13 14:48:02 [INFO] Processing request of type CallToolRequest
+2026-03-13 14:48:02 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 14:48:02 [INFO] ==================================================
+2026-03-13 14:48:02 [INFO] video_add_lower_third START
+2026-03-13 14:48:02 [INFO]   video     : D:\testmcp\Race_Forza.mp4
+2026-03-13 14:48:02 [INFO]   output    : D:\testmcp\Lower_third_test.mp4
+2026-03-13 14:48:02 [INFO]   name      : 'Dominic Toretto'
+2026-03-13 14:48:02 [INFO]   title     : 'Family'
+2026-03-13 14:48:02 [INFO]   start     : 2.0s  duration: 4.0s
+2026-03-13 14:48:02 [INFO]   animation : fadein  position: lower_left
+2026-03-13 14:48:02 [DEBUG] Validating file: D:\testmcp\Race_Forza.mp4
+2026-03-13 14:48:02 [DEBUG] File valid: D:\testmcp\Race_Forza.mp4 (34.5 MB)
+2026-03-13 14:48:03 [DEBUG] Duration of Race_Forza.mp4: 80.94s
+2026-03-13 14:48:03 [INFO] Lower third visible: 2.00s -> 6.00s
+2026-03-13 14:48:03 [INFO] Name filter built
+2026-03-13 14:48:03 [DEBUG]   drawtext=text='Dominic Toretto':fontsize=36:fontcolor=white:x=w*0.04:y=h*0.80:box=1:boxcolor=black@0.55:boxborderw=10:alpha='if(lt(t,2.0),0,if(lt(t,2.400),(t-2.0)/0.400,if(lt(t,5.600),1,if(lt(t,6.0),(6.0-t)/0.400,0))))'
+2026-03-13 14:48:03 [INFO] Title filter built
+2026-03-13 14:48:03 [DEBUG]   drawtext=text='Family':fontsize=24:fontcolor=yellow:x=w*0.04:y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(lt(t,2.0),0,if(lt(t,2.400),(t-2.0)/0.400,if(lt(t,5.600),1,if(lt(t,6.0),(6.0-t)/0.400,0))))'
+2026-03-13 14:48:03 [INFO] Running FFmpeg
+2026-03-13 14:48:03 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Race_Forza.mp4 -vf drawtext=text='Dominic Toretto':fontsize=36:fontcolor=white:x=w*0.04:y=h*0.80:box=1:boxcolor=black@0.55:boxborderw=10:alpha='if(lt(t,2.0),0,if(lt(t,2.400),(t-2.0)/0.400,if(lt(t,5.600),1,if(lt(t,6.0),(6.0-t)/0.400,0))))',drawtext=text='Family':fontsize=24:fontcolor=yellow:x=w*0.04:y=h*0.87:box=1:boxcolor=black@0.55:boxborderw=8:alpha='if(lt(t,2.0),0,if(lt(t,2.400),(t-2.0)/0.400,if(lt(t,5.600),1,if(lt(t,6.0),(6.0-t)/0.400,0))))' -c:v libx264 -preset ultrafast -crf 23 -threads 4 -c:a copy D:\testmcp\Lower_third_test.mp4
+2026-03-13 14:52:02 [DEBUG] FFmpeg succeeded
+2026-03-13 14:52:02 [DEBUG] Duration of Lower_third_test.mp4: 80.94s
+2026-03-13 14:52:02 [INFO] video_add_lower_third COMPLETE
+2026-03-13 14:52:02 [INFO]   output   : D:\testmcp\Lower_third_test.mp4 (67.03 MB)
+2026-03-13 14:52:02 [INFO]   name     : 'Dominic Toretto'  title: 'Family'
+2026-03-13 14:52:02 [INFO]   timing   : 2.0s -> 6.0s  animation: fadein
+2026-03-13 14:52:02 [INFO] ==================================================
+2026-03-13 14:52:02 [INFO] Tool SUCCESS: Lower third 'Dominic Toretto' added at 2.0s-6.0s with 'fadein' animation
+2026-03-13 14:52:02 [DEBUG] Response sent
+2026-03-13 16:29:28 [INFO] ============================================================
+2026-03-13 16:29:28 [INFO] Video Editor MCP Server starting up
+2026-03-13 16:29:28 [INFO] Log file: D:\MCP\video_editor_mcp\logs\video_editor.log
+2026-03-13 16:29:28 [DEBUG] Initializing server 'video_editor_mcp'
+2026-03-13 16:29:28 [DEBUG] Registering handler for ListToolsRequest
+2026-03-13 16:29:28 [DEBUG] Registering handler for CallToolRequest
+2026-03-13 16:29:28 [DEBUG] Registering handler for ListResourcesRequest
+2026-03-13 16:29:28 [DEBUG] Registering handler for ReadResourceRequest
+2026-03-13 16:29:28 [DEBUG] Registering handler for PromptListRequest
+2026-03-13 16:29:28 [DEBUG] Registering handler for GetPromptRequest
+2026-03-13 16:29:28 [DEBUG] Registering handler for ListResourceTemplatesRequest
+2026-03-13 16:29:28 [INFO] FastMCP server initialized
+2026-03-13 16:29:28 [DEBUG] Using proactor: IocpProactor
+2026-03-13 16:31:01 [INFO] ============================================================
+2026-03-13 16:31:01 [INFO] Video Editor MCP Server starting up
+2026-03-13 16:31:01 [INFO] Log file: D:\MCP\video_editor_mcp\logs\video_editor.log
+2026-03-13 16:31:01 [DEBUG] Initializing server 'video_editor_mcp'
+2026-03-13 16:31:01 [DEBUG] Registering handler for ListToolsRequest
+2026-03-13 16:31:01 [DEBUG] Registering handler for CallToolRequest
+2026-03-13 16:31:01 [DEBUG] Registering handler for ListResourcesRequest
+2026-03-13 16:31:01 [DEBUG] Registering handler for ReadResourceRequest
+2026-03-13 16:31:01 [DEBUG] Registering handler for PromptListRequest
+2026-03-13 16:31:01 [DEBUG] Registering handler for GetPromptRequest
+2026-03-13 16:31:01 [DEBUG] Registering handler for ListResourceTemplatesRequest
+2026-03-13 16:31:01 [INFO] FastMCP server initialized
+2026-03-13 16:31:02 [DEBUG] Using proactor: IocpProactor
+2026-03-13 16:31:02 [DEBUG] Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-03-13 16:31:02 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020B43178190>
+2026-03-13 16:31:02 [INFO] Processing request of type ListToolsRequest
+2026-03-13 16:31:02 [DEBUG] Dispatching request of type ListToolsRequest
+2026-03-13 16:31:02 [DEBUG] Response sent
+2026-03-13 16:31:02 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020B431782D0>
+2026-03-13 16:31:02 [INFO] Processing request of type ListPromptsRequest
+2026-03-13 16:31:02 [DEBUG] Dispatching request of type ListPromptsRequest
+2026-03-13 16:31:02 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020B42FAB490>
+2026-03-13 16:31:02 [INFO] Processing request of type ListResourcesRequest
+2026-03-13 16:31:02 [DEBUG] Dispatching request of type ListResourcesRequest
+2026-03-13 16:31:02 [DEBUG] Listing resources
+2026-03-13 16:31:02 [DEBUG] Response sent
+2026-03-13 16:31:02 [DEBUG] Response sent
+2026-03-13 16:34:40 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020B430C4B00>
+2026-03-13 16:34:40 [INFO] Processing request of type CallToolRequest
+2026-03-13 16:34:40 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 16:34:40 [INFO] ==================================================
+2026-03-13 16:34:40 [INFO] video_add_subtitles START
+2026-03-13 16:34:40 [INFO]   video  : D:\testmcp\13_2_26.mp4
+2026-03-13 16:34:40 [INFO]   output : D:\testmcp\13_2_26_subtitled.mp4
+2026-03-13 16:34:40 [INFO]   lang   : auto-detect
+2026-03-13 16:34:40 [INFO]   style  : classic
+2026-03-13 16:34:40 [DEBUG] Validating file: D:\testmcp\13_2_26.mp4
+2026-03-13 16:34:40 [DEBUG] File valid: D:\testmcp\13_2_26.mp4 (84.6 MB)
+2026-03-13 16:39:00 [INFO] STEP 1: Extracting audio
+2026-03-13 16:39:00 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\13_2_26.mp4 -vn -acodec pcm_s16le -ar 16000 -ac 1 C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmpgw6vbbci\audio.wav
+2026-03-13 16:39:01 [DEBUG] FFmpeg succeeded
+2026-03-13 16:39:01 [INFO] Audio extracted: 4.79 MB
+2026-03-13 16:39:01 [INFO] STEP 2: Loading Whisper model: base
+2026-03-13 16:39:10 [INFO] Whisper model loaded
+2026-03-13 16:39:10 [INFO] STEP 3: Transcribing | lang=auto
+2026-03-13 16:40:22 [INFO] Transcribed: lang=en | segments=18
+2026-03-13 16:40:22 [INFO] STEP 4: Building SRT
+2026-03-13 16:40:22 [INFO] Chunking 18 raw segments (max 7 words/line)
+2026-03-13 16:40:22 [INFO] Chunking done: 18 -> 50 segments (18 splits)
+2026-03-13 16:40:22 [DEBUG] Building SRT from 50 segments
+2026-03-13 16:40:22 [DEBUG]   SRT [1] 00:00:00,000 --> 00:00:02,480 | 'The next module is Post-Craper. This module'
+2026-03-13 16:40:22 [DEBUG]   SRT [2] 00:00:02,480 --> 00:00:04,960 | 'performs a keyword based search on LinkedIn'
+2026-03-13 16:40:22 [DEBUG]   SRT [3] 00:00:04,960 --> 00:00:07,439 | 'posts.'
+2026-03-13 16:40:22 [DEBUG]   SRT [4] 00:00:07,440 --> 00:00:10,519 | 'Using some predefined keywords, the scraper automatically'
+2026-03-13 16:40:22 [DEBUG]   SRT [5] 00:00:10,519 --> 00:00:13,599 | 'searches LinkedIn posts and identifies'
+2026-03-13 16:40:22 [DEBUG]   SRT [6] 00:00:13,599 --> 00:00:17,413 | 'relevant content. We will start by putting'
+2026-03-13 16:40:22 [DEBUG]   SRT [7] 00:00:17,413 --> 00:00:21,226 | 'search keywords as remote, comma, any other'
+2026-03-13 16:40:22 [DEBUG]   SRT [8] 00:00:21,226 --> 00:00:25,039 | 'keyword we'
+2026-03-13 16:40:22 [DEBUG]   SRT [9] 00:00:25,039 --> 00:00:28,959 | 'need to write. These can be written'
+2026-03-13 16:40:22 [DEBUG]   SRT [10] 00:00:28,959 --> 00:00:32,879 | 'as many as we want by separating'
+2026-03-13 16:40:22 [DEBUG]   SRT [11] 00:00:33,840 --> 00:00:37,840 | 'commas. Next we have blacklisted keywords. If'
+2026-03-13 16:40:22 [DEBUG]   SRT [12] 00:00:37,840 --> 00:00:41,840 | 'any post contains these blacklisted keywords,'
+2026-03-13 16:40:22 [DEBUG]   SRT [13] 00:00:41,840 --> 00:00:44,640 | 'those posts will be not scraped. So'
+2026-03-13 16:40:22 [DEBUG]   SRT [14] 00:00:44,640 --> 00:00:47,439 | 'we can put up like hiring or'
+2026-03-13 16:40:22 [DEBUG]   SRT [15] 00:00:47,439 --> 00:00:50,239 | 'job posts and these posts'
+2026-03-13 16:40:22 [DEBUG]   SRT [16] 00:00:50,240 --> 00:00:52,346 | 'will not be scraped if they contain'
+2026-03-13 16:40:22 [DEBUG]   SRT [17] 00:00:52,346 --> 00:00:54,453 | 'blacklisted keywords. We have default time range'
+2026-03-13 16:40:22 [DEBUG]   SRT [18] 00:00:54,453 --> 00:00:56,560 | 'set it as'
+2026-03-13 16:40:22 [DEBUG]   SRT [19] 00:00:56,560 --> 00:00:59,413 | '24 hours and maximum post that would'
+2026-03-13 16:40:22 [DEBUG]   SRT [20] 00:00:59,413 --> 00:01:02,266 | 'be scraped will be 15. We can'
+2026-03-13 16:40:22 [DEBUG]   SRT [21] 00:01:02,266 --> 00:01:05,120 | 'change these numbers as well.'
+2026-03-13 16:40:22 [DEBUG]   SRT [22] 00:01:05,120 --> 00:01:07,733 | "So let's suppose we put 10 maximum"
+2026-03-13 16:40:22 [DEBUG]   SRT [23] 00:01:07,733 --> 00:01:10,346 | 'post posted within the time rate 24'
+2026-03-13 16:40:22 [DEBUG]   SRT [24] 00:01:10,346 --> 00:01:12,960 | 'hours.'
+2026-03-13 16:40:22 [DEBUG]   SRT [25] 00:01:13,599 --> 00:01:16,026 | 'Once we click on scrape post, we'
+2026-03-13 16:40:22 [DEBUG]   SRT [26] 00:01:16,026 --> 00:01:18,453 | 'will get the post. Those are posted'
+2026-03-13 16:40:22 [DEBUG]   SRT [27] 00:01:18,453 --> 00:01:20,879 | 'within 24 hours.'
+2026-03-13 16:40:22 [DEBUG]   SRT [28] 00:01:22,079 --> 00:01:24,746 | 'We will receive maximum 10 number of'
+2026-03-13 16:40:22 [DEBUG]   SRT [29] 00:01:24,746 --> 00:01:27,413 | 'posts. The system is configured with specific'
+2026-03-13 16:40:22 [DEBUG]   SRT [30] 00:01:27,413 --> 00:01:30,079 | 'keywords'
+2026-03-13 16:40:22 [DEBUG]   SRT [31] 00:01:30,079 --> 00:01:32,026 | 'related to our target audience industry or'
+2026-03-13 16:40:22 [DEBUG]   SRT [32] 00:01:32,026 --> 00:01:33,973 | 'requirements. It can public post and extract'
+2026-03-13 16:40:22 [DEBUG]   SRT [33] 00:01:33,973 --> 00:01:35,919 | 'the data.'
+2026-03-13 16:40:22 [DEBUG]   SRT [34] 00:01:36,640 --> 00:01:40,213 | 'Here we have received posts related to'
+2026-03-13 16:40:22 [DEBUG]   SRT [35] 00:01:40,213 --> 00:01:43,786 | 'the keywords and it does not include'
+2026-03-13 16:40:22 [DEBUG]   SRT [36] 00:01:43,786 --> 00:01:47,359 | 'blacklisted keywords.'
+2026-03-13 16:40:22 [DEBUG]   SRT [37] 00:01:48,719 --> 00:01:50,933 | 'So once we receive these posts, we'
+2026-03-13 16:40:22 [DEBUG]   SRT [38] 00:01:50,933 --> 00:01:53,146 | 'can click on view on LinkedIn and'
+2026-03-13 16:40:22 [DEBUG]   SRT [39] 00:01:53,146 --> 00:01:55,359 | 'this will redirect us to the'
+2026-03-13 16:40:22 [DEBUG]   SRT [40] 00:01:55,359 --> 00:01:57,840 | 'LinkedIn. Here we can have the detailed'
+2026-03-13 16:40:22 [DEBUG]   SRT [41] 00:01:57,840 --> 00:02:00,319 | 'view of post and the author that'
+2026-03-13 16:40:22 [DEBUG]   SRT [42] 00:02:00,319 --> 00:02:02,799 | 'posted this post'
+2026-03-13 16:40:22 [DEBUG]   SRT [43] 00:02:02,879 --> 00:02:07,573 | 'and carry the further conversation. This scraper'
+2026-03-13 16:40:22 [DEBUG]   SRT [44] 00:02:07,573 --> 00:02:12,266 | 'gives us the details of the post,'
+2026-03-13 16:40:22 [DEBUG]   SRT [45] 00:02:12,266 --> 00:02:16,960 | 'the basic keywords'
+2026-03-13 16:40:22 [DEBUG]   SRT [46] 00:02:16,960 --> 00:02:20,400 | 'that we put and the author who'
+2026-03-13 16:40:22 [DEBUG]   SRT [47] 00:02:20,400 --> 00:02:23,840 | 'has posted the post, the likes and'
+2026-03-13 16:40:22 [DEBUG]   SRT [48] 00:02:23,840 --> 00:02:27,280 | 'comments on the post and on which'
+2026-03-13 16:40:22 [DEBUG]   SRT [49] 00:02:27,280 --> 00:02:34,360 | 'data was posted. These are the posts'
+2026-03-13 16:40:22 [DEBUG]   SRT [50] 00:02:34,360 --> 00:02:41,439 | 'which we got from the post scraper.'
+2026-03-13 16:40:22 [INFO] SRT built: 50 entries, 3339 chars
+2026-03-13 16:40:22 [INFO] SRT exported: D:\testmcp\13_2_26_subtitled.srt
+2026-03-13 16:40:22 [INFO] STEP 5: Burning subtitles
+2026-03-13 16:40:22 [INFO] force_style: FontSize=32,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BackColour=&H99000000,Outline=2,Shadow=1,Alignment=2,MarginV=30
+2026-03-13 16:40:22 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\13_2_26.mp4 -vf subtitles='C\:/Users/AKSHAT~1.THA/AppData/Local/Temp/tmpgw6vbbci/subtitles.srt':force_style='FontSize=32,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BackColour=&H99000000,Outline=2,Shadow=1,Alignment=2,MarginV=30' -c:v libx264 -preset ultrafast -crf 23 -threads 4 -c:a copy D:\testmcp\13_2_26_subtitled.mp4
+2026-03-13 16:40:50 [DEBUG] FFmpeg succeeded
+2026-03-13 16:40:51 [DEBUG] Duration of 13_2_26_subtitled.mp4: 157.03s
+2026-03-13 16:40:51 [INFO] video_add_subtitles COMPLETE
+2026-03-13 16:40:51 [INFO]   output : D:\testmcp\13_2_26_subtitled.mp4 (13.67 MB, 157.03s)
+2026-03-13 16:40:51 [INFO]   lines  : 50 | lang: en
+2026-03-13 16:40:51 [INFO] ==================================================
+2026-03-13 16:40:51 [INFO] Tool SUCCESS: Subtitles added to '13_2_26_subtitled.mp4' — 50 lines, lang: en
+2026-03-13 16:40:51 [DEBUG] Response sent
+2026-03-13 16:40:51 [INFO] Warning: UserWarning: FP16 is not supported on CPU; using FP32 instead
+2026-03-13 17:17:01 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020B430269F0>
+2026-03-13 17:17:01 [INFO] Processing request of type CallToolRequest
+2026-03-13 17:17:01 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 17:17:01 [INFO] ==================================================
+2026-03-13 17:17:01 [INFO] video_add_voiceover START
+2026-03-13 17:17:01 [INFO]   video    : D:\testmcp\13_2_26.mp4
+2026-03-13 17:17:01 [INFO]   output   : D:\testmcp\Dubbed.mp4
+2026-03-13 17:17:01 [INFO]   engine   : edge
+2026-03-13 17:17:01 [INFO]   voice    : en_female
+2026-03-13 17:17:01 [INFO]   speed    : 1.0x
+2026-03-13 17:17:01 [INFO]   start    : 0.0s
+2026-03-13 17:17:01 [INFO]   text     : The next module is Post-Scraper. This module performs a keyword based search on ... (1649 chars)
+2026-03-13 17:17:01 [DEBUG] Validating file: D:\testmcp\13_2_26.mp4
+2026-03-13 17:17:01 [DEBUG] File valid: D:\testmcp\13_2_26.mp4 (84.6 MB)
+2026-03-13 17:17:05 [DEBUG] Duration of 13_2_26.mp4: 157.03s
+2026-03-13 17:17:05 [INFO] Video duration: 157.03s
+2026-03-13 17:17:05 [INFO] STEP 1: TTS generation | engine=edge
+2026-03-13 17:17:06 [INFO] Edge TTS | voice=en-US-JennyNeural | speed=1.0x
+2026-03-13 17:17:06 [DEBUG] Edge TTS rate string: +0%
+2026-03-13 17:17:16 [INFO] Edge TTS generated: 627.3 KB mp3
+2026-03-13 17:17:16 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp_7b2m548\voiceover.mp3 -ar 44100 -ac 2 C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp_7b2m548\voiceover.wav
+2026-03-13 17:17:17 [DEBUG] FFmpeg succeeded
+2026-03-13 17:17:17 [INFO] Converted to WAV: C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp_7b2m548\voiceover.wav
+2026-03-13 17:17:17 [DEBUG] Duration of voiceover.wav: 107.06s
+2026-03-13 17:17:17 [INFO] TTS audio: 107.06s | 18.01 MB
+2026-03-13 17:17:17 [INFO] STEP 2: No padding needed (start_time=0)
+2026-03-13 17:17:17 [INFO] STEP 3: Mixing voiceover with video audio
+2026-03-13 17:17:17 [INFO] Mix filter: [0:a]volume=0.0[orig];[1:a]volume=1.0[vo];[orig][vo]amix=inputs=2:duration=longest:dropout_transition=1[aout]
+2026-03-13 17:17:17 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\13_2_26.mp4 -i C:\Users\AKSHAT~1.THA\AppData\Local\Temp\tmp_7b2m548\voiceover.wav -filter_complex [0:a]volume=0.0[orig];[1:a]volume=1.0[vo];[orig][vo]amix=inputs=2:duration=longest:dropout_transition=1[aout] -map 0:v -map [aout] -c:v copy -c:a aac -ar 44100 -threads 4 D:\testmcp\Dubbed.mp4
+2026-03-13 17:21:01 [DEBUG] FFmpeg succeeded
+2026-03-13 17:21:01 [DEBUG] Duration of Dubbed.mp4: 157.03s
+2026-03-13 17:21:01 [INFO] video_add_voiceover COMPLETE
+2026-03-13 17:21:01 [INFO]   output        : D:\testmcp\Dubbed.mp4 (82.53 MB, 157.03s)
+2026-03-13 17:21:01 [INFO]   engine        : edge
+2026-03-13 17:21:01 [INFO]   voice used    : en-US-JennyNeural
+2026-03-13 17:21:01 [INFO]   tts duration  : 107.06s
+2026-03-13 17:21:01 [INFO]   text length   : 1649 chars
+2026-03-13 17:21:01 [INFO] ==================================================
+2026-03-13 17:21:01 [INFO] Tool SUCCESS: Voiceover added using edge TTS (en-US-JennyNeural) — 107.1s of speech starting at 0.0s
+2026-03-13 17:21:01 [DEBUG] Response sent
+2026-03-13 18:08:52 [DEBUG] Received message: <mcp.shared.session.RequestResponder object at 0x0000020B430FEF10>
+2026-03-13 18:08:52 [INFO] Processing request of type CallToolRequest
+2026-03-13 18:08:52 [DEBUG] Dispatching request of type CallToolRequest
+2026-03-13 18:08:52 [INFO] ==================================================
+2026-03-13 18:08:52 [INFO] video_add_smart_music START
+2026-03-13 18:08:52 [INFO]   video     : D:\testmcp\trimmed_segment.mp4
+2026-03-13 18:08:52 [INFO]   music     : D:\testmcp\Yeh Tune Kya Kia by Javed Bashir - Tuti.mp3
+2026-03-13 18:08:52 [INFO]   output    : D:\testmcp\Rtestel.mp4
+2026-03-13 18:08:52 [INFO]   strategy  : calm
+2026-03-13 18:08:52 [INFO]   music_vol : 0.8
+2026-03-13 18:08:52 [INFO]   orig_vol  : 0.0
+2026-03-13 18:08:52 [INFO]   fade      : 2.0s
+2026-03-13 18:08:52 [DEBUG] Validating file: D:\testmcp\trimmed_segment.mp4
+2026-03-13 18:08:52 [DEBUG] File valid: D:\testmcp\trimmed_segment.mp4 (21.7 MB)
+2026-03-13 18:08:52 [DEBUG] Validating file: D:\testmcp\Yeh Tune Kya Kia by Javed Bashir - Tuti.mp3
+2026-03-13 18:08:52 [DEBUG] File valid: D:\testmcp\Yeh Tune Kya Kia by Javed Bashir - Tuti.mp3 (15.6 MB)
+2026-03-13 18:08:52 [INFO] Both files validated
+2026-03-13 18:08:52 [DEBUG] Duration of trimmed_segment.mp4: 60.01s
+2026-03-13 18:08:52 [DEBUG] Duration of Yeh Tune Kya Kia by Javed Bashir - Tuti.mp3: 408.94s
+2026-03-13 18:08:52 [INFO] Video duration : 60.01s
+2026-03-13 18:08:52 [INFO] Music duration : 408.94s
+2026-03-13 18:08:52 [INFO] Need 60.01s of music
+2026-03-13 18:08:52 [INFO] STEP 2: Music energy analysis
+2026-03-13 18:08:52 [INFO] Extracting PCM for energy analysis (mono 22050Hz)
+2026-03-13 18:08:52 [DEBUG] FFmpeg command:
+  ffmpeg -y -hide_banner -i D:\testmcp\Yeh Tune Kya Kia by Javed Bashir - Tuti.mp3 -ac 1 -ar 22050 -f s16le C:\Users\AKSHAT~1
