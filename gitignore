@@ -1,0 +1,87 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ── Virtual environment ────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+logs/
+*.log
+*.log.*
+
+# ── Temporary / working files ─────────────────────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.trf                    # vidstab transform files
+*.srt.tmp
+
+# ── Media files (don't commit large video/audio) ──────────────────────────────
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.aac
+*.m4a
+*.ogg
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.trf
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDE / Editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# ── Whisper model cache ───────────────────────────────────────────────────────
+# Whisper downloads models to ~/.cache/whisper — not in project dir, but just in case
+*.pt
+models/
+
+# ── Edge TTS cache ────────────────────────────────────────────────────────────
+.edge_tts_cache/
+
+# ── Environment variables ─────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Test artifacts ────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+test_output/
