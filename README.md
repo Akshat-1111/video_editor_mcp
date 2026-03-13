@@ -59,35 +59,35 @@ This is normal — the tool uses `ultrafast` preset by default to minimize wait 
 ## 🛠 Tools — All 15
 
 ### Phase 1 — Core Editing
-| Tool | Description | Speed |
-|------|-------------|-------|
-| `video_trim_clip` | Cut to start/end time — stream copy, no re-encoding | ⚡ Instant |
-| `video_merge_clips` | Merge 2+ clips with 40+ transitions (fade, wipe, zoom, slide...) | 🐢 Medium |
-| `video_add_music` | Mix background music with volume control and fade-out | 🐢 Medium |
-| `video_add_smart_music` | Auto-picks the best segment of a song to match video energy | 🐢 Medium |
+| Tool | Description |
+|------|-------------|
+| `video_trim_clip` | Cut to start/end time — stream copy, no re-encoding | 
+| `video_merge_clips` | Merge 2+ clips with 40+ transitions (fade, wipe, zoom, slide...) | 
+| `video_add_music` | Mix background music with volume control and fade-out |
+| `video_add_smart_music` | Auto-picks the best segment of a song to match video energy |
 
 ### Phase 2 — Text & Overlays
-| Tool | Description | Speed |
-|------|-------------|-------|
-| `video_add_animated_text` | Animated text — fadein, fadeout, slidein, typewriter | 🐢 Medium |
-| `video_add_lower_third` | Broadcast-style name/title overlay with animated entrance | 🐢 Medium |
+| Tool | Description |
+|------|-------------|
+| `video_add_animated_text` | Animated text — fadein, fadeout, slidein, typewriter |
+| `video_add_lower_third` | Broadcast-style name/title overlay with animated entrance |
 
 ### Phase 3 — AI Features
-| Tool | Description | Speed |
-|------|-------------|-------|
-| `video_add_subtitles` | Auto subtitles via Whisper — 5 style presets, exports SRT | 🐌 Slow |
-| `video_remove_silence` | Cuts silent gaps, optional filler word removal | 🐌 Slow |
-| `video_add_voiceover` | Text-to-speech — auto-detects internet and uses Edge neural TTS or offline SAPI | 🐢 Medium |
+| Tool | Description |
+|------|-------------|
+| `video_add_subtitles` | Auto subtitles via Whisper — 5 style presets, exports SRT |
+| `video_remove_silence` | Cuts silent gaps, optional filler word removal |
+| `video_add_voiceover` | Text-to-speech — auto-detects internet and uses Edge neural TTS or offline SAPI |
 
 ### Phase 4 — Polish & Export
-| Tool | Description | Speed |
-|------|-------------|-------|
-| `video_convert_aspect_ratio` | Reformat for YouTube / Reels / TikTok / Instagram — crop, pad, blur | 🐢 Medium |
-| `video_change_speed` | Slow-mo or fast-forward 0.1x–10x with pitch-corrected audio | 🐢 Medium |
-| `video_extract_thumbnail` | Pull a frame — auto sharpness scoring, middle, or timestamp | ⚡ Instant |
-| `video_color_grade` | 7 presets: cinematic, warm, cool, vintage, vivid, matte, noir. Or go custom. | 🐢 Medium |
-| `video_remove_noise` | Denoise video grain — fast (hqdn3d) or quality (nlmeans) mode | 🐢–🐌 Slow |
-| `video_stabilize` | 2-pass vidstab stabilization for shaky footage | 🐌 Slow |
+| Tool | Description |
+|------|-------------|
+| `video_convert_aspect_ratio` | Reformat for YouTube / Reels / TikTok / Instagram — crop, pad, blur |
+| `video_change_speed` | Slow-mo or fast-forward 0.1x–10x with pitch-corrected audio |
+| `video_extract_thumbnail` | Pull a frame — auto sharpness scoring, middle, or timestamp |
+| `video_color_grade` | 7 presets: cinematic, warm, cool, vintage, vivid, matte, noir. Or go custom. |
+| `video_remove_noise` | Denoise video grain — fast (hqdn3d) or quality (nlmeans) mode |
+| `video_stabilize` | 2-pass vidstab stabilization for shaky footage |
 
 ---
 
